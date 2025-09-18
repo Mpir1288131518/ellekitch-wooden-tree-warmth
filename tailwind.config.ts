@@ -16,12 +16,29 @@ export default {
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
+        ring: "hsl(var(--ring))", 
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        
+        /* Brand colors for Ellekitch */
+        "brand-primary": "hsl(var(--brand-primary))",
+        "brand-primary-foreground": "hsl(var(--brand-primary-foreground))",
+        "brand-secondary": "hsl(var(--brand-secondary))",
+        "brand-secondary-foreground": "hsl(var(--brand-secondary-foreground))",
+        
+        /* Wooden tones */
+        "wood-light": "hsl(var(--wood-light))",
+        "wood-medium": "hsl(var(--wood-medium))",
+        "wood-dark": "hsl(var(--wood-dark))",
+        
+        /* Surface colors */
+        surface: "hsl(var(--surface))",
+        "surface-foreground": "hsl(var(--surface-foreground))",
+        
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          hover: "hsl(var(--primary-hover))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
@@ -57,6 +74,13 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+      },
+      /* Custom shadows for product photography feel */
+      boxShadow: {
+        'product': 'var(--shadow-product)',
+        'sm': 'var(--shadow-sm)',
+        'md': 'var(--shadow-md)', 
+        'lg': 'var(--shadow-lg)',
       },
       borderRadius: {
         lg: "var(--radius)",
