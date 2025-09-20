@@ -22,11 +22,12 @@ const HeroSection = () => {
               Wooden Tree Design Heat Resistant Trivet
             </h1>
 
-            {/* CTA Button */}
-            <div className="space-y-4">
-              <Button className="btn-cta text-xl py-6">
-                Buy Now - $17.99
-              </Button>
+            {/* Average Rating */}
+            <div className="flex items-center gap-2">
+              <div className="flex items-center">
+                <span className="text-primary">⭐️⭐️⭐️⭐️☆</span>
+              </div>
+              <span className="text-sm text-content">4.53/5 based on 15 reviews</span>
             </div>
 
             {/* Selectors */}
@@ -59,6 +60,13 @@ const HeroSection = () => {
                   </SelectContent>
                 </Select>
               </div>
+            </div>
+
+            {/* CTA Button */}
+            <div className="space-y-4">
+              <Button className="btn-cta text-xl py-6">
+                Buy Now - $17.99
+              </Button>
             </div>
 
             {/* Key Features */}

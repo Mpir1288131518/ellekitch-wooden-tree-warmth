@@ -2,24 +2,24 @@ import { Star } from 'lucide-react';
 
 const testimonials = [
   {
-    name: "Sarah Mitchell",
-    rating: 5,
-    review: "Beautiful design and works perfectly! The modular pieces are so clever - I use them as coasters for tea and then combine them for hot dishes. Quality is excellent."
+    name: "Efren Stamm",
+    rating: 4,
+    review: "Same as description and quick delivered~ fortunately, merchant is okay, but seller need to pack more carefully~no bubble"
   },
   {
-    name: "David Chen", 
+    name: "Delmar Emmerich", 
     rating: 5,
-    review: "Love how these look on my kitchen counter. They're both functional and decorative. The wood quality is outstanding and they've held up perfectly after months of use."
+    review: "Arrived sooner than expected. The overall finish is fine and I like the design. I have a luxurious feeling because it's wood. I don't need up to 3, but I bought it. I don't know if it will break, but I intend to repurchase."
   },
   {
-    name: "Maria Rodriguez",
-    rating: 5,
-    review: "These trivets are exactly what I was looking for! The heat protection is fantastic and the tree design adds such a nice natural touch to my modern kitchen."
+    name: "Forrest Turner",
+    rating: 4,
+    review: "It seems better than the color is bright."
   },
   {
-    name: "James Wilson",
+    name: "Francisco Bernhard",
     rating: 5,
-    review: "Great purchase! The modular design is genius - you can configure them however you need. Easy to clean and store. Highly recommend for anyone who loves quality kitchen accessories."
+    review: "You can raise hot ones right away and use them for dining desk decoration. I like that I can raise hot ones right away and use them for dining desk decoration. I like that"
   }
 ];
 
@@ -37,6 +37,13 @@ const TestimonialsSection = () => {
     <section className="py-8 bg-surface">
       <div className="container-custom">
         <div className="text-center mb-8">
+          {/* Average Rating Display */}
+          <div className="mb-4">
+            <div className="flex items-center justify-center gap-2">
+              <span className="text-primary">⭐️⭐️⭐️⭐️☆</span>
+              <span className="text-sm text-content">4.53/5 based on 15 reviews</span>
+            </div>
+          </div>
           <h2>What Our Customers Say</h2>
         </div>
 

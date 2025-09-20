@@ -31,8 +31,8 @@ const AdditionalImages = () => {
               />
             </div>
             <div className="mt-4 text-center">
-              <h3 className="font-semibold text-wood-dark mb-1">Beautiful Color Options</h3>
-              <p className="text-content">Choose the perfect shade to match your kitchen</p>
+              <h3 className="font-semibold text-wood-dark mb-1">Multi-Functional Use</h3>
+              <p className="text-content">Perfect as a trivet, coaster, or stylish tabletop accent</p>
             </div>
           </div>
         </div>
