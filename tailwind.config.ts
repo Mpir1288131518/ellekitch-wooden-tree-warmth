@@ -21,6 +21,8 @@ export default {
         foreground: "hsl(var(--foreground))",
         
         /* Brand colors for Ellekitch */
+        "brand": "hsl(var(--brand-primary))",
+        "brand-dark": "hsl(22 95% 50%)",
         "brand-primary": "hsl(var(--brand-primary))",
         "brand-primary-foreground": "hsl(var(--brand-primary-foreground))",
         "brand-secondary": "hsl(var(--brand-secondary))",

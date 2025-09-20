@@ -34,22 +34,22 @@ const TestimonialsSection = () => {
   };
 
   return (
-    <section className="section-padding bg-surface">
+    <section className="py-8 bg-surface">
       <div className="container-custom">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <h2>What Our Customers Say</h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
           {testimonials.map((testimonial, index) => (
             <div key={index} className="product-card text-center">
-              <div className="mb-4">
-                <h4 className="font-semibold text-wood-dark mb-2">{testimonial.name}</h4>
-                <div className="flex justify-center gap-1 mb-3">
+              <div className="mb-3">
+                <h4 className="font-semibold text-wood-dark mb-1 text-sm">{testimonial.name}</h4>
+                <div className="flex justify-center gap-1 mb-2">
                   {renderStars(testimonial.rating)}
                 </div>
               </div>
-              <p className="text-muted-foreground text-sm leading-relaxed">
+              <p className="text-content text-xs leading-snug">
                 "{testimonial.review}"
               </p>
             </div>

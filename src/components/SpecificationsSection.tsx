@@ -14,19 +14,19 @@ const specifications = [
 
 const SpecificationsSection = () => {
   return (
-    <section className="section-padding bg-background">
+    <section className="py-8 bg-background">
       <div className="container-custom">
-        <div className="text-center mb-16">
+        <div className="text-center mb-6">
           <h2>Product Specifications</h2>
         </div>
 
         <div className="max-w-3xl mx-auto">
           <div className="product-card">
-            <div className="space-y-6">
+            <div className="space-y-3">
               {specifications.map((spec, index) => (
-                <div key={index} className="flex flex-col sm:flex-row sm:justify-between border-b border-border/50 pb-4 last:border-b-0 last:pb-0">
-                  <dt className="font-medium text-wood-dark mb-2 sm:mb-0 sm:w-1/3">{spec.label}</dt>
-                  <dd className="text-muted-foreground sm:w-2/3 sm:text-right">{spec.value}</dd>
+                <div key={index} className="flex flex-col sm:flex-row sm:justify-between border-b border-border/50 pb-2 last:border-b-0 last:pb-0">
+                  <dt className="font-medium text-wood-dark mb-1 sm:mb-0 sm:w-1/3 text-sm">{spec.label}</dt>
+                  <dd className="text-content sm:w-2/3 sm:text-right text-sm">{spec.value}</dd>
                 </div>
               ))}
             </div>

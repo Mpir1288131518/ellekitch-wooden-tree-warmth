@@ -12,7 +12,7 @@ import Footer from '../components/Footer';
 const Index = () => {
   return (
     <main className="min-h-screen bg-background">
-      {/* Hero Section with brand, title, price, CTA, selectors, and product image */}
+      {/* Hero Section with brand, title, CTA, selectors, key features, and product image */}
       <HeroSection />
       
       {/* Product Description with lifestyle image */}
@@ -21,14 +21,14 @@ const Index = () => {
       {/* Video Section - landscape product demo */}
       <VideoSection />
       
-      {/* Features Section - Why You'll Love This */}
+      {/* Features Section - Why You'll Love This (4 remaining features) */}
       <FeaturesSection />
+      
+      {/* Additional Product Images (moved before specifications) */}
+      <AdditionalImages />
       
       {/* Product Specifications */}
       <SpecificationsSection />
-      
-      {/* Additional Product Images */}
-      <AdditionalImages />
       
       {/* FAQ Section with accordion */}
       <FAQSection />

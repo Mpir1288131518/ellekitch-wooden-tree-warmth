@@ -111,19 +111,25 @@
   
   /* Typography hierarchy */
   h1 {
-    @apply text-4xl md:text-5xl font-bold text-wood-dark leading-tight;
+    @apply font-bold text-wood-dark leading-tight;
+  }
+
+  .main-title {
+    font-size: 1.875rem;
   }
   
   h2 {
-    @apply text-2xl md:text-3xl font-semibold text-wood-dark mb-6;
+    @apply text-2xl md:text-3xl font-semibold text-wood-dark mb-3;
   }
   
   h3 {
-    @apply text-xl font-medium text-wood-dark mb-4;
+    @apply text-lg font-medium text-wood-dark mb-2;
   }
   
-  p {
-    @apply text-muted-foreground leading-relaxed;
+  p, .text-content {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    @apply text-muted-foreground;
   }
 }
 
@@ -131,21 +137,39 @@
   /* CTA Button based on reference design */
   .btn-cta {
     @apply bg-primary hover:bg-primary-hover text-primary-foreground font-semibold py-4 px-8 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg transform hover:scale-[1.02];
+    width: 75%; /* 25% wider than before */
   }
   
   /* Product card elevated style */
   .product-card {
-    @apply bg-card rounded-xl p-6 shadow-product border border-border/50;
+    @apply bg-card rounded-xl p-4 shadow-product border border-border/50;
   }
   
   /* Feature icon container */
   .feature-icon {
-    @apply w-12 h-12 rounded-full bg-accent flex items-center justify-center text-accent-foreground;
+    @apply w-8 h-8 rounded-full bg-accent flex items-center justify-center text-accent-foreground;
+  }
+
+  /* Minimal Feature Items */
+  .feature-minimal {
+    @apply text-center space-y-2;
+  }
+
+  .feature-minimal .feature-icon {
+    @apply w-8 h-8 bg-accent rounded-full flex items-center justify-center mx-auto;
+  }
+
+  .feature-minimal h4 {
+    @apply text-sm font-medium text-wood-dark;
+  }
+
+  .feature-minimal p {
+    @apply text-xs text-muted-foreground;
   }
   
-  /* Section spacing */
+  /* Section spacing - Minimal */
   .section-padding {
-    @apply py-16 md:py-24;
+    @apply py-8 md:py-10 lg:py-12;
   }
   
   /* Container with proper spacing */

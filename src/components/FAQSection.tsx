@@ -26,20 +26,20 @@ const faqs = [
 
 const FAQSection = () => {
   return (
-    <section className="section-padding bg-background">
+    <section className="py-8 bg-background">
       <div className="container-custom">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <h2>Frequently Asked Questions</h2>
         </div>
 
         <div className="max-w-3xl mx-auto">
-          <Accordion type="single" collapsible className="w-full">
+          <Accordion type="single" collapsible className="w-full space-y-2">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-left font-medium text-wood-dark">
+              <AccordionItem key={index} value={`item-${index}`} className="border-b border-border/50">
+                <AccordionTrigger className="text-left font-medium text-wood-dark text-base leading-tight py-3">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed">
+                <AccordionContent className="text-content leading-relaxed pb-3">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

@@ -1,4 +1,4 @@
-import { Palette, Shield, Settings, Leaf, Grid3X3, Sparkles, Droplets } from 'lucide-react';
+import { Palette, Settings, Grid3X3, Sparkles } from 'lucide-react';
 
 const features = [
   {
@@ -7,19 +7,9 @@ const features = [
     description: "Elegant tree-inspired modular design that enhances any kitchen décor"
   },
   {
-    icon: Shield, 
-    title: "Heat Resistance",
-    description: "Superior protection for your surfaces from hot cookware up to high temperatures"
-  },
-  {
     icon: Settings,
     title: "Multi-Functional",
     description: "Use as individual coasters or combine for larger trivets and serving purposes"
-  },
-  {
-    icon: Leaf,
-    title: "Eco-Friendly",
-    description: "Made from sustainable wood materials for environmentally conscious homes"
   },
   {
     icon: Grid3X3,
@@ -30,30 +20,25 @@ const features = [
     icon: Sparkles,
     title: "Compact & Decorative",
     description: "Space-saving storage that doubles as beautiful kitchen decoration"
-  },
-  {
-    icon: Droplets,
-    title: "Easy to Clean",
-    description: "Simple maintenance with just a gentle wipe to keep pristine condition"
   }
 ];
 
 const FeaturesSection = () => {
   return (
-    <section className="section-padding bg-surface">
+    <section className="py-8 bg-surface">
       <div className="container-custom">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <h2>Why You'll Love This</h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 gap-4 max-w-2xl mx-auto">
           {features.map((feature, index) => (
-            <div key={index} className="text-center space-y-4">
-              <div className="feature-icon mx-auto">
-                <feature.icon className="w-6 h-6" />
+            <div key={index} className="feature-minimal">
+              <div className="feature-icon">
+                <feature.icon className="w-4 h-4 text-brand" />
               </div>
-              <h3 className="font-semibold text-wood-dark">{feature.title}</h3>
-              <p className="text-muted-foreground">{feature.description}</p>
+              <h4>{feature.title}</h4>
+              <p>{feature.description}</p>
             </div>
           ))}
         </div>
