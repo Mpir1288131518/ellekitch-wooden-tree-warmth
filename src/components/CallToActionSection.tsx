@@ -1,6 +1,8 @@
 import { Button } from '@/components/ui/button';
 
 const CallToActionSection = () => {
+  // Default values for bottom CTA (users would have selected above)
+  const defaultCheckoutUrl = 'https://ellekitch.com/cart/52164400873801:1'; // Beige, quantity 1
   return (
     <section className="py-8 bg-background">
       <div className="container-custom">
@@ -21,7 +23,7 @@ const CallToActionSection = () => {
                   asChild
                 >
                   <a 
-                    href="https://ellekitch.com/checkouts/cn/hWN32HlKGdfJ6bXNkUq0CPOo/en-fi"
+                    href={defaultCheckoutUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

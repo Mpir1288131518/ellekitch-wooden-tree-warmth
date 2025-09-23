@@ -8,6 +8,18 @@ const HeroSection = () => {
   const [selectedVariant, setSelectedVariant] = useState('beige');
   const [quantity, setQuantity] = useState(1);
 
+  // Variant ID mapping
+  const variantIds = {
+    beige: '52164400873801',
+    brown: '52164400906569'
+  };
+
+  // Generate dynamic checkout URL
+  const getCheckoutUrl = () => {
+    const variantId = variantIds[selectedVariant as keyof typeof variantIds];
+    return `https://ellekitch.com/cart/${variantId}:${quantity}`;
+  };
+
   return (
     <section className="section-padding bg-background">
       <div className="container-custom">
@@ -69,7 +81,7 @@ const HeroSection = () => {
                 asChild
               >
                 <a 
-                  href="https://ellekitch.com/checkouts/cn/hWN32HlKGdfJ6bXNkUq0CPOo/en-fi"
+                  href={getCheckoutUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
