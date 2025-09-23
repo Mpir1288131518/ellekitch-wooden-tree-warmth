@@ -16,8 +16,17 @@ const CallToActionSection = () => {
               </p>
               
               <div className="space-y-3">
-                <Button className="btn-cta text-xl py-6 px-12">
-                  Order Now - $17.99
+                <Button 
+                  className="btn-cta text-xl py-6 px-12" 
+                  asChild
+                >
+                  <a 
+                    href="https://ellekitch.com/checkouts/cn/hWN32HlKGdfJ6bXNkUq0CPOo/en-fi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Order Now - $17.99
+                  </a>
                 </Button>
               </div>
               

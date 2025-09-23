@@ -64,8 +64,17 @@ const HeroSection = () => {
 
             {/* CTA Button */}
             <div className="space-y-4">
-              <Button className="btn-cta text-xl py-6">
-                Buy Now - $17.99
+              <Button 
+                className="btn-cta text-xl py-6" 
+                asChild
+              >
+                <a 
+                  href="https://ellekitch.com/checkouts/cn/hWN32HlKGdfJ6bXNkUq0CPOo/en-fi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Buy Now - $17.99
+                </a>
               </Button>
             </div>
 
