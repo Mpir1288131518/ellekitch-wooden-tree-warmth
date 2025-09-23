@@ -40,14 +40,18 @@ const Footer = () => {
           <h4 className="font-semibold mb-2 text-sm text-wood-light">Follow Us</h4>
           <div className="flex justify-center gap-3">
             <a 
-              href="#" 
+              href="https://www.instagram.com/ellekitchshop/" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-8 h-8 bg-primary rounded-full flex items-center justify-center hover:bg-primary-hover transition-colors"
               aria-label="Follow us on Instagram"
             >
               <Instagram className="w-4 h-4 text-primary-foreground" />
             </a>
             <a 
-              href="#" 
+              href="https://uk.pinterest.com/ellekitchshop/" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-8 h-8 bg-primary rounded-full flex items-center justify-center hover:bg-primary-hover transition-colors"
               aria-label="Follow us on Pinterest"
             >
