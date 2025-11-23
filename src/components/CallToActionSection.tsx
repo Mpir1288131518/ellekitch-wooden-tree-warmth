@@ -27,7 +27,7 @@ const CallToActionSection = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Order Now - $21.79
+                    Order Now - £17.99
                   </a>
                 </Button>
               </div>
