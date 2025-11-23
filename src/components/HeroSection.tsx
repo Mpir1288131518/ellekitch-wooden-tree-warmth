@@ -85,7 +85,7 @@ const HeroSection = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Buy Now - $17.99
+                  Buy Now - $21.79
                 </a>
               </Button>
             </div>
